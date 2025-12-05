@@ -1,0 +1,19 @@
+body { 
+    font-family: Arial; 
+    text-align: center; 
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 240px;
+    background: #eee;
+    padding: 20px;
+    border-radius: 10px;
+}

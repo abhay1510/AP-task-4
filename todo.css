@@ -1,0 +1,28 @@
+body { 
+    font-family: Arial; 
+    text-align: center; 
+}
+
+input {
+    padding: 8px;
+    width: 250px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    margin: 8px auto;
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    cursor: pointer;
+}
